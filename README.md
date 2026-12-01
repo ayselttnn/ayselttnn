@@ -1,16 +1,16 @@
-## Hi there 👋
+## Merhaba, ben Ayşe Altun 👋
 
-<!--
-**ayselttnn/ayselttnn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bursa Uludağ Üniversitesi **Bilgisayar Mühendisliği 1. sınıf** öğrencisiyim. Yazılım geliştirme temellerini öğrenmeye, web teknolojileri ve programlama üzerine pratik yaparak kendimi geliştirmeye odaklanıyorum.
 
-Here are some ideas to get you started:
+### 🚀 Şu Sıralar Neler Yapıyorum?
+- 🎓 **Bursa Uludağ Üniversitesi** Bilgisayar Mühendisliği bölümünde eğitimime devam ediyorum.
+- 💻 **HTML, CSS, JavaScript** ve **Python** konularında çalışmalar ve küçük projeler geliştiriyorum.
+- 📅 Her gün düzenli olarak GitHub üzerinden kod ve öğrenme notları paylaşarak gelişimimi takip ediyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Öğrendiğim ve Kullandığım Teknolojiler
+- **Web Geliştirme:** HTML, CSS, JavaScript
+- **Programlama Dilleri:** Python
+- **Araçlar:** Git, GitHub, VS Code
+
+### 📫 Bana Ulaşın
+- **GitHub:** [@ayselttnn](https://github.com/ayselttnn)
